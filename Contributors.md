@@ -6,5 +6,7 @@
 
 # Translation
 * comradekingu: 🌎 translation coordination, weblate admin
-* pedroabel: translator 🇧🇷 pt-BR
+* lxbzmy: translator 🇨🇳 zh-CN
+* milotype: translator 🇭🇷 hr-HR
 * pbneves: translator 🇵🇹 pt-PT
+* pedroabel: translator 🇧🇷 pt-BR

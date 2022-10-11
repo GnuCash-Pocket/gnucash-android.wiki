@@ -6,7 +6,8 @@
 * XilinJia: 👨‍💻 developer
 
 # Translation
-* comradekingu: 🌎 translation coordination, weblate admin
+* comradekingu: 🌎 translation coordination, weblate adminw
+* djbrown: translator 🇩🇪 de-DE
 * Kaligula0: translator 🇵🇱 pl-PL
 * lxbzmy: translator 🇨🇳 zh-CN
 * milotype: translator 🇭🇷 hr-HR

@@ -1,7 +1,7 @@
 # Core Team
-* djbrown: 👷‍♂️ maintainer
-* gutierri: 👷‍♂️ maintainer
-* Kaligula0: 🔧 bug fixer
+* djbrown: 👨‍💼 owner
+* gutierri: 👨‍💼 owner
+* Kaligula0: 👷‍♂️ maintainer (🔧 bug fixer)
 * pnemonic78: 📅 project manager
 * XilinJia: 👨‍💻 developer
 

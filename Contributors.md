@@ -14,8 +14,8 @@ Contains all owners and members.
 | djbrown | (admin) | 🎢 pipeline |
 | gutierri | maintainer |
 | JeanGarf | | 👨‍💻 developer |
-| Kaligula0 | (admin) | 🐞 bug fixer |
-| pnemonic78 | maintainer | 📅 project manager |
+| Kaligula0 | (admin) | 📅 project manager |
+| pnemonic78 | maintainer | 👨‍💻 developer |
 | reul |  | |
 | XilinJia | | 👨‍💻 developer |
 

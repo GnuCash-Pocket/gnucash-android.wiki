@@ -1,7 +1,7 @@
 In GitHub there are [organization roles](https://docs.github.com/en/organizations/managing-peoples-access-to-your-organization-with-roles/roles-in-an-organization) (member, owner) and [repository roles](https://docs.github.com/en/organizations/managing-user-access-to-your-organizations-repositories/managing-repository-roles/repository-roles-for-an-organization) (read, triage, write, maintain, admin).
 Organization members can also be managed in [teams](https://docs.github.com/en/organizations/organizing-members-into-teams/about-teams).
 
-Currently djbrown and gutierri are owners.
+Currently djbrown and Kaligula0 are owners.
 All others are members.
 
 # Team "all"
@@ -12,9 +12,9 @@ Contains all owners and members.
 | --- | --- | --- |
 | _axiopisty_ | triage| |
 | djbrown | (admin) | 🎢 pipeline |
-| gutierri | (admin) |
+| gutierri | maintainer |
 | JeanGarf | | 👨‍💻 developer |
-| Kaligula0 | maintainer | 🐞 bug fixer |
+| Kaligula0 | (admin) | 🐞 bug fixer |
 | pnemonic78 | maintainer | 📅 project manager |
 | reul |  | |
 | XilinJia | | 👨‍💻 developer |
